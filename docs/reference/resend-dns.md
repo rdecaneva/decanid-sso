@@ -1,4 +1,4 @@
-# Resend sending domain
+# Resend sending-domain DNS records
 
 Sender: `decanID <noreply@mail.decaneva.cloud>`.
 Region: US East (N. Virginia). Sending enabled, receiving disabled; open/click tracking disabled.
