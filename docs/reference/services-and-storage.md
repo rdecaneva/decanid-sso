@@ -1,6 +1,6 @@
 # Services, storage, and endpoints
 
-Shared single sign-on at **https://sso.decaneva.cloud/**, powered by Authentik 2026.8.5 and PostgreSQL 16. Resend supplies SMTP delivery from **decanID <noreply@mail.decaneva.cloud>**.
+Shared single sign-on at **https://sso.decaneva.cloud/**, powered by Authentik 2026.11.0 and PostgreSQL 16. Resend supplies SMTP delivery from **decanID <noreply@mail.decaneva.cloud>**.
 
 | Service | Purpose | Storage / network |
 | --- | --- | --- |

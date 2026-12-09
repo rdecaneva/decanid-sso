@@ -9,6 +9,7 @@ import os
 from pathlib import Path
 
 from django.db import transaction
+from authentik.stages.password.models import PasswordDevice
 from authentik.core.models import Group, User
 
 ISSUER = "https://sso.decaneva.cloud/application/o/mtg-tabletop/"
@@ -51,8 +52,7 @@ with transaction.atomic():
                 type="internal", path="users/mtg-tabletop", is_active=True,
                 attributes={"mtg_tabletop_prod_user_id": mtg_id, "email_verified": False},
             )
-            user.set_unusable_password()
-            user.save(update_fields=["password"])
+            PasswordDevice.set_unusable_password(user)
         user.attributes = {**user.attributes, "mtg_tabletop_prod_user_id": mtg_id}
         user.save(update_fields=["attributes"])
         user.groups.remove(admins)

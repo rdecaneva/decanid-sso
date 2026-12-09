@@ -9,6 +9,7 @@ import os
 from pathlib import Path
 
 from django.db import transaction
+from authentik.stages.password.models import PasswordDevice
 from authentik.core.models import Group, User
 
 source = Path("/tmp/mtg-dev-users.json")
@@ -44,8 +45,7 @@ with transaction.atomic():
                 type="internal", path="users/mtg-dev", is_active=True,
                 attributes={"mtg_dev_user_id": mtg_id, "email_verified": False},
             )
-            user.set_unusable_password()
-            user.save(update_fields=["password"])
+            PasswordDevice.set_unusable_password(user)
         user.groups.remove(dev_admins, dev_users)
         (dev_admins if row.get("admin") else dev_users).users.add(user)
         user.attributes = {**user.attributes, "mtg_dev_user_id": mtg_id, "email_verified": False}

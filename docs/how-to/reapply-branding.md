@@ -15,3 +15,15 @@ docker compose up -d --no-deps server worker
 ```
 
 When upgrading Authentik, review the asset and template paths listed in the [services reference](../reference/services-and-storage.md#branding-mounts). Design rationale: [About the decanID branding](../explanation/branding-design.md).
+
+## Application icons
+
+Portal icons are copies of each app's logo in `branding/app-icons/`:
+
+```sh
+docker compose exec -T server ak shell < scripts/configure-app-icons.py
+```
+
+## After an upgrade
+
+Upgrading Authentik can restore the sign-in flow's default title ("Welcome to authentik!"), as 2026.11.0 did. Check the login page and reapply branding if it is back.

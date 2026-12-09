@@ -1,6 +1,6 @@
 # decanID
 
-Shared single sign-on at **https://sso.decaneva.cloud/**, powered by Authentik 2026.8.5 and PostgreSQL 16. Orbit uses decanID for account sign-in. Resend supplies SMTP delivery from **decanID <noreply@mail.decaneva.cloud>**.
+Shared single sign-on at **https://sso.decaneva.cloud/**, powered by Authentik 2026.11.0 and PostgreSQL 16. Orbit uses decanID for account sign-in. Resend supplies SMTP delivery from **decanID <noreply@mail.decaneva.cloud>**.
 
 ## Quick start
 
