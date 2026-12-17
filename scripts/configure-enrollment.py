@@ -66,6 +66,9 @@ group = Group.objects.get(name="orbit-users")
 if group.is_superuser:
     return False
 user.groups.add(group)
+botc, _ = Group.objects.get_or_create(name="botc-users", defaults={"is_superuser": False})
+if not botc.is_superuser:
+    user.groups.add(botc)
 user.attributes["email_verified"] = True
 user.save(update_fields=["attributes"])
 return True''',

@@ -1,6 +1,6 @@
 # Groups and permissions
 
-Orbit and the MTG dev site use decanID. MTG production still uses its local account system.
+Orbit, Game Stats and the MTG dev site use decanID. MTG production still uses its local account system.
 
 | Group | Permission |
 | --- | --- |
@@ -11,6 +11,8 @@ Orbit and the MTG dev site use decanID. MTG production still uses its local acco
 | `mtg-dev-user` | General MTG dev access, without administration |
 | `mtg-tabletop-admins` | MTG dev administration |
 | `mtg-tabletop-users` | General MTG dev access, without administration |
+| `stats-admins` | Game Stats administration |
+| `stats-users` | General Game Stats access, without administration |
 | `decanid-users` | General decanID enrollment membership; does not independently grant app access |
 
 - These groups do not grant Authentik administration.
