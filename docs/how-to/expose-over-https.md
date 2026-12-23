@@ -19,7 +19,7 @@ docker compose -f ../decan-cloud-nginx/compose.yaml restart certificates
 ## Reach the local listeners from another computer
 
 ```sh
-ssh -L 9001:127.0.0.1:9001 <user>@<docker-host>
+ssh -L 9002:127.0.0.1:9002 <user>@<docker-host>
 ```
 
 Background and current values: [Services and storage](../reference/services-and-storage.md#dns-and-https-state), [About the decanID access model](../explanation/access-model.md).

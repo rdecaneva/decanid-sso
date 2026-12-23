@@ -16,7 +16,7 @@ Named volumes retain PostgreSQL data (`database`), uploaded data (`data`), certi
 
 ## Local listeners
 
-- HTTP: http://127.0.0.1:9001/ (port 9001 avoids Portainer's port 9000).
+- HTTP: http://127.0.0.1:9002/ (port 9002 avoids Portainer's port 9000 and Valheim's port 9001).
 - HTTPS: https://127.0.0.1:9443/ uses Authentik's own certificate, independently of the public Nginx certificate.
 - Both bind to loopback.
 
